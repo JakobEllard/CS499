@@ -25,7 +25,7 @@ Columns are as follows: "id" a Unique primary key generated automatically, "name
 
 The "days" data is nested (days contain exercises, which contain sets) and is always read and saved together with the block. Stored as JSONB to avoid splitting into a ton of tables
 
-#### How API and database support the app
+### How API and database support the app
 
 -Opening the app: react calls "GET /api/blocks/latest" and shows the saved block
 -Creating a block: the setup form calls "POST /api/blocks".
@@ -37,7 +37,7 @@ The "days" data is nested (days contain exercises, which contain sets) and is al
 
 
 
-##### Old live prototype
+### Old live prototype
 everything works locally and my setup instructions should work as intended but I haven't hosted my database online yet so the GitHub pages is not updated
 Live Prototype URL: (https://jakobellard.github.io/CS499/)
 
