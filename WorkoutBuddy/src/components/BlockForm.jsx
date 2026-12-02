@@ -4,7 +4,7 @@ import { useState } from 'react'
 export default function BlockForm({ onCreate }) {
   const [name, setName] = useState('')
   const [goal, setGoal] = useState('surplus')
-  const [plannedDays, setPlannedDays] = useState(12)
+  const [plannedDays, setPlannedDays] = useState(30)
 
   function handleSubmit(event) {
     event.preventDefault()
