@@ -4,11 +4,13 @@ import SetCell from './SetCell'
 export default function ExerciseRow({ exercise, onSetChange }) {
   return (
     <tr>
-      <th>{exercise.name}</th>
+      <th scope="row">{exercise.name}</th>
       {exercise.sets.map((set, setIndex) => (
         <SetCell
           key={setIndex}
           set={set}
+          exerciseName={exercise.name}
+          setNumber={setIndex + 1}
           onChange={(field, value) => onSetChange(setIndex, field, value)}
         />
       ))}

@@ -5,21 +5,21 @@ const DAY_TYPES = ['Upper', 'Lower', 'Push', 'Pull', 'Legs', 'Full body']
 
 export default function DayNav({ dayIndex, totalDays, dayType, onPrev, onNext, onAddDay, onTypeChange }) {
   return (
-    <div className="day-nav">
+    <nav className="day-nav" aria-label="Workout days">
 
-      <button onClick={onPrev} disabled={dayIndex === 0} label="Previous day">←</button>
+      <button type="button" onClick={onPrev} disabled={dayIndex === 0} aria-label="Previous day">←</button>
 
-      <div className="day-label">
+      <div className="day-label" aria-live="polite">
         Day {dayIndex + 1}
-        <select value={dayType} onChange={(e) => onTypeChange(e.target.value)}>
+        <select name="dayType" aria-label="Day type" value={dayType} onChange={(e) => onTypeChange(e.target.value)}>
           {DAY_TYPES.map((type) => (
             <option key={type}>{type}</option>
           ))}
         </select>
       </div>
 
-      <button onClick={onNext} disabled={dayIndex === totalDays - 1} label="Next day">→</button>
-      <button onClick={onAddDay}>Add day +</button>
-    </div>
+      <button type="button" onClick={onNext} disabled={dayIndex === totalDays - 1} aria-label="Next day">→</button>
+      <button type="button" onClick={onAddDay}>Add day +</button>
+    </nav>
   )
 }

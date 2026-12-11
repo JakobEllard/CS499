@@ -78,13 +78,13 @@ export default function App() {
     }
   }
 
-  if (loading) return <div className="panel">Loading...</div>
+  if (loading) return <div className="panel" role="status">Loading...</div>
 
   // if there is no block yet then show the form
   if (!block) {
     return (
       <>
-        {error && <p className="panel">{error}</p>}
+        {error && <p className="panel" role="alert">{error}</p>}
         <BlockForm onCreate={createBlock} />
       </>
     )
@@ -132,7 +132,7 @@ export default function App() {
       <p className="subtitle">
         {block.goal === 'surplus' ? 'Calorie surplus' : 'Calorie deficit'} · Day {dayIndex + 1} of {block.plannedDays} planned
       </p>
-      {error && <p>{error}</p>}
+      {error && <p role="alert">{error}</p>}
 
       <DayNav
         dayIndex={dayIndex}

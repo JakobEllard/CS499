@@ -36,14 +36,15 @@ export default function ExerciseTable({ day, onChange }) {
 
   return (
     <table>
+      <caption className="visually-hidden">Exercises, weight, reps and RPE for this day</caption>
       <thead>
         <tr>
-          <th />
+          <th scope="col"><span className="visually-hidden">Exercise</span></th>
           {Array.from({ length: day.setCount }, (_, i) => (
-            <th key={i}>Set {i + 1}</th>
+            <th key={i} scope="col">Set {i + 1}</th>
           ))}
-          <th>
-            <button className="link" onClick={addSet}>Add Set +</button>
+          <th scope="col">
+            <button type="button" className="link" onClick={addSet}>Add Set +</button>
           </th>
         </tr>
       </thead>
@@ -60,12 +61,14 @@ export default function ExerciseTable({ day, onChange }) {
         <tr>
           <th colSpan={day.setCount + 2}>
             <input
+              name="newExercise"
+              aria-label="New exercise name"
               value={newName}
               onChange={(e) => setNewName(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && addExercise()}
               placeholder="Add an exercise (e.g. Bench Press)"
             />
-            <button className="link" onClick={addExercise}>Add +</button>
+            <button type="button" className="link" onClick={addExercise} aria-label="Add exercise">Add +</button>
           </th>
         </tr>
       </tbody>

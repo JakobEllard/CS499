@@ -1,14 +1,5 @@
 -- Run in pgAdmin Query Tool while connected to workout_buddy
 
-CREATE TABLE workouts (
-  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  name TEXT NOT NULL CHECK (length(trim(name)) > 0),
-  sets INTEGER NOT NULL DEFAULT 0,
-  reps INTEGER NOT NULL DEFAULT 0,
-  completed BOOLEAN NOT NULL DEFAULT FALSE
-);
-
-
 CREATE TABLE blocks (
   id           UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   name         TEXT NOT NULL CHECK (length(trim(name)) > 0),

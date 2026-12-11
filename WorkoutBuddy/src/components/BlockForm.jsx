@@ -19,20 +19,20 @@ export default function BlockForm({ onCreate }) {
   }
 
   return (
-    <form className="panel" onSubmit={handleSubmit}>
-      <h1>New Training Block</h1>
+    <form className="panel" onSubmit={handleSubmit} aria-labelledby="new-block-title">
+      <h1 id="new-block-title">New Training Block</h1>
 
 
       <label>
         Block Name
-        <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Summer bulk" />
+        <input name="blockName" autoComplete="off" value={name} onChange={(e) => setName(e.target.value)} placeholder="Summer bulk"/>
       </label>
 
 
 
       <label>
         Calories
-        <select value={goal} onChange={(e) => setGoal(e.target.value)}>
+        <select name="goal" value={goal} onChange={(e) => setGoal(e.target.value)}>
 
           <option value="surplus">Surplus</option>
           <option value="deficit">Deficit</option>
@@ -44,6 +44,7 @@ export default function BlockForm({ onCreate }) {
         Planned training days
 
         <input
+          name="plannedDays"
           type="number"
           min="1"
           value={plannedDays}
