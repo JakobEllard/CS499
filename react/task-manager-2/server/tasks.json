@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "text": "Finish React assignment",
+    "completed": false
+  },
+  {
+    "id": "2",
+    "text": "Study Express",
+    "completed": true
+  },
+  {
+    "id": "48c5ce96-d385-4785-af64-fe4b2653e7ee",
+    "text": "Review REST methods",
+    "completed": false
+  }
+]

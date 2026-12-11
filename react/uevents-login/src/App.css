@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.app {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 16px 24px;
+  background: #ececec;
+  border: 1px solid #888;
+}
+
+.block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  border-radius: 16px;
+  padding: 6px 12px;
+  border: 1px solid #888;
+  background: white;
+  cursor: pointer;
+}
+
+.day-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.day-box {
+  background: #c9daf8;
+  border: 1px solid #888;
+  padding: 10px 20px;
+  font-size: 22px;
+}
+
+/* lets the table scroll sideways on small screens */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.exercise-table {
+  border-collapse: collapse;
+  background: white;
+  width: 100%;
+}
+
+.exercise-table th,
+.exercise-table td {
+  padding: 8px;
+  border-left: 1px solid #333;
+  text-align: center;
+}
+
+.exercise-table th:first-child,
+.exercise-table td:first-child {
+  border-left: none;
+  text-align: left;
+}
+
+/* grey stripe on every other row, like the wireframe */
+.exercise-table tbody tr:nth-child(even) {
+  background: #c9c9c9;
+}
+
+.exercise-name {
+  font-size: 18px;
+}
+
+.cell input {
+  width: 48px;
+  text-align: center;
+}
+
+/* a recommended set is faded with a tiny label on top */
+.faded input {
+  color: #888;
+}
+
+.cell small {
+  display: block;
+  font-size: 9px;
+  color: #666;
+}
+
+.add-exercise {
+  margin-top: 8px;
+  background: white;
+  padding: 8px;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 0;
+    padding: 12px;
+  }
+}
